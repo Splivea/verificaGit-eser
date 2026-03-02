@@ -5,13 +5,13 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in)
+        Scanner sc = new Scanner(System.in);
         Cassa cassa = new Cassa();
         int scelta;
 
         do {
-            Menu.scrivi();
-            scelta = s.nextInt();
+            Menu.stampa();
+            scelta = sc.nextInt();
 
             if (scelta >= 1 && scelta <= 3)
                 cassa.aggiungi(Menu.scegli(scelta));
@@ -20,8 +20,8 @@ public class Main {
                 System.out.print("Totale: " + cassa.totale());
 
             else if (scelta == 5) {
-                System.uot.print("Soldi: ");
-                double s = sc.nextdouble();
+                System.out.print("Soldi: ");
+                double s = sc.nextDouble();
                 cassa.paga(s);
             }
 
